@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocoperatorscollection-ls",
-    "description": "Opencontent Template Operator Collection",
+    "name": "se7enxweb/ocoperatorscollection",
+    "description": "A collection of handy template operators for Exponential.",
     "type": "exponential-extension",
     "authors": [        
         {

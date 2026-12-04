@@ -11,7 +11,7 @@ class ocoperatorscollectionInfo
     public static function info()
     {
         return array( 'Name' => "ocoperatorscollection",
-                      'Version' => "2.2.2",
+                      'Version' => "2.2.3",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
